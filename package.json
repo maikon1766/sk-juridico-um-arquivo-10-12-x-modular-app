@@ -1,0 +1,51 @@
+{
+  "name": "sk-juridico-um-arquivo-10-12-x-modular",
+  "version": "1.0.0",
+  "description": "SK-Juridico-um-arquivo-10-12-X-modular",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7771,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikon1766.skjuridicoumarquivo1012xmodular.pc",
+    "productName": "SK-Juridico-um-arquivo-10-12-X-modular",
+    "executableName": "sk-juridico-um-arquivo-10-12-x-modular",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SK-Juridico-um-arquivo-10-12-X-modular",
+      "artifactName": "sk-juridico-um-arquivo-10-12-x-modular-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "sk-juridico-um-arquivo-10-12-x-modular-sem-instalar.exe"
+    }
+  }
+}
