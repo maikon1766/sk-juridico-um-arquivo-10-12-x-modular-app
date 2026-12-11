@@ -1,0 +1,17 @@
+{
+  "titulo": "SK-Juridico-um-arquivo-10-12-X-modular",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "index.html",
+      "nome": "SK Jurídico HTML",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}

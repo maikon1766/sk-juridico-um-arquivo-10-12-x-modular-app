@@ -1,0 +1,1 @@
+body{font-family:"Times New Roman",serif;font-size:12pt;line-height:1.5;text-align:justify;max-width:16cm;margin:2cm auto}' + (folha.classList.contains('recuo') ? 'p{text-indent:2.5cm}' : '') + 'h1{font-size:14pt;text-align:center;text-transform:uppercase}h2{font-size:12pt;text-transform:uppercase}blockquote{margin-left:4cm;font-size:10pt;line-height:1}p{margin:0 0 .4em}

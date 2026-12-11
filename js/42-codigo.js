@@ -1,0 +1,1 @@
+window.JANELA_BARRA = 'header.topo';
